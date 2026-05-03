@@ -1,0 +1,30 @@
+{
+  "name": "private-code-server",
+  "version": "1.0.0",
+  "description": "A Cloudflare Worker that serves private GitHub repository tarballs to authenticated clients",
+  "homepage": "https://github.com/zxdong262-apps/private-code-server#readme",
+  "bugs": {
+    "url": "https://github.com/zxdong262-apps/private-code-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zxdong262-apps/private-code-server.git"
+  },
+  "license": "MIT",
+  "author": "ZHAO Xudong <zxdong@gmail.com>",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0",
+    "wrangler": "^3.60.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
